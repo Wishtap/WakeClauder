@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wake Claude</string>
+    <string name="channel_name">Wake word listener</string>
+
+    <string name="start">Start listening</string>
+    <string name="stop">Stop</string>
+
+    <string name="status_starting">Starting…</string>
+    <string name="status_listening">Listening for \"%1$s\"</string>
+    <string name="status_cooldown">Heard it! Opening Claude…</string>
+    <string name="status_mic_busy">Paused, another app is using the mic</string>
+    <string name="status_stopped">Not listening</string>
+    <string name="status_error">Something went wrong</string>
+    <string name="ui_listening">Listening ✓  (you can leave this screen)</string>
+    <string name="custom_keyword">custom wake word</string>
+
+    <string name="err_no_key">Paste your Picovoice AccessKey first.</string>
+    <string name="err_init">Wake word engine failed to start: %1$s</string>
+    <string name="err_launch">Couldn\'t open Claude. Is the Claude app installed? Try the other launch mode.</string>
+    <string name="err_foreground">Android blocked the mic service. Open this app and tap Start.</string>
+    <string name="need_overlay">Allow \"Display over other apps\" so Wake Claude can open Claude from the background.</string>
+
+    <string name="label_status">Status</string>
+    <string name="label_setup">Setup</string>
+    <string name="label_access_key">Picovoice AccessKey (free)</string>
+    <string name="get_key">Get a free AccessKey</string>
+    <string name="label_keyword">Wake word</string>
+    <string name="import_ppn">Import custom .ppn (e.g. \"Hey Claude\")</string>
+    <string name="ppn_imported">Custom wake word imported and selected.</string>
+    <string name="ppn_failed">Import failed: %1$s</string>
+    <string name="sensitivity_fmt">Sensitivity: %1$d%%</string>
+    <string name="cooldown_fmt">Pause after detection: %1$ds</string>
+    <string name="label_launch">When I hear it, open…</string>
+    <string name="mode_assistant">Default assistant (same as power-button hold)</string>
+    <string name="mode_app">The Claude app directly</string>
+    <string name="test_launch">Test launch now</string>
+
+    <string name="label_permissions">Permissions</string>
+    <string name="perm_mic">Allow microphone</string>
+    <string name="perm_mic_ok">Microphone ✓</string>
+    <string name="perm_notif">Allow notifications</string>
+    <string name="perm_notif_ok">Notifications ✓</string>
+    <string name="perm_overlay">Allow display over other apps</string>
+    <string name="perm_overlay_ok">Display over other apps ✓</string>
+    <string name="battery">Battery: set to Unrestricted (recommended)</string>
+
+    <string name="help">Wake word changes apply the next time you tap Start. Restart after a reboot: Android doesn\'t let apps reopen the mic on their own at boot.</string>
+</resources>

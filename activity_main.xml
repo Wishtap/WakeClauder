@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView style="@style/Section" android:text="@string/label_status" />
+
+        <TextView
+            android:id="@+id/status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:paddingBottom="12dp" />
+
+        <Button
+            android:id="@+id/toggle"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:textSize="18sp"
+            android:text="@string/start" />
+
+        <TextView style="@style/Section" android:text="@string/label_setup" />
+
+        <TextView style="@style/Label" android:text="@string/label_access_key" />
+        <EditText
+            android:id="@+id/access_key"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textPassword"
+            android:importantForAutofill="no"
+            android:hint="AccessKey" />
+        <Button
+            android:id="@+id/get_key"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/get_key" />
+
+        <TextView style="@style/Label" android:text="@string/label_keyword" />
+        <Spinner
+            android:id="@+id/keyword"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+        <Button
+            android:id="@+id/import_ppn"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/import_ppn" />
+
+        <TextView android:id="@+id/sensitivity_label" style="@style/Label" />
+        <SeekBar
+            android:id="@+id/sensitivity"
+            android:layout_width="match_parent"
+            android:layout_height="40dp" />
+
+        <TextView android:id="@+id/cooldown_label" style="@style/Label" />
+        <SeekBar
+            android:id="@+id/cooldown"
+            android:layout_width="match_parent"
+            android:layout_height="40dp" />
+
+        <TextView style="@style/Label" android:text="@string/label_launch" />
+        <RadioGroup
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <RadioButton
+                android:id="@+id/mode_assistant"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/mode_assistant" />
+            <RadioButton
+                android:id="@+id/mode_app"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/mode_app" />
+        </RadioGroup>
+        <Button
+            android:id="@+id/test_launch"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/test_launch" />
+
+        <TextView style="@style/Section" android:text="@string/label_permissions" />
+        <Button android:id="@+id/perm_mic" style="@style/PermButton" android:text="@string/perm_mic" />
+        <Button android:id="@+id/perm_notif" style="@style/PermButton" android:text="@string/perm_notif" />
+        <Button android:id="@+id/perm_overlay" style="@style/PermButton" android:text="@string/perm_overlay" />
+        <Button android:id="@+id/battery" style="@style/PermButton" android:text="@string/battery" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="16dp"
+            android:textSize="13sp"
+            android:alpha="0.7"
+            android:text="@string/help" />
+    </LinearLayout>
+</ScrollView>
